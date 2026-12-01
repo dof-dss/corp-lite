@@ -22,8 +22,8 @@ is_admin: false
 permissions:
   - 'access administration pages'
   - 'access content'
-  - 'access media overview'
   - 'access content overview'
+  - 'access media overview'
   - 'access toolbar'
   - 'create url aliases'
   - 'readonlymode access messages'
