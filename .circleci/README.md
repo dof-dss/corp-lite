@@ -7,7 +7,7 @@ For local deprecation checks using the same runner and policy as CI:
 
 ```bash
 ddev phpstan web/modules/origins
-ddev phpstan web/modules/custom web/modules/origins web/themes/custom
+ddev phpstan web/modules/custom web/modules/interim web/modules/origins web/themes/custom
 ```
 
 The host command reads the sibling `webdev-ci/scripts/phpstan/deprecations.sh`.
@@ -35,14 +35,16 @@ nisra, afbini, hseni, etini and northsouthministerialcouncil. It checks the targ
 copies the parent environment's database and files, then runs these steps for
 **each site**, failing on a failed bootstrap or command:
 
-1. Bootstrap Drupal and run database updates.
+1. Bootstrap Drupal, run `upgrade-preflight`, then run database updates.
 2. Rebuild caches and import configuration.
 3. If Structure Sync is enabled, import blocks and taxonomies using safe mode.
 4. Enable QA accounts, reset their passwords and rebuild caches.
 
-This Drupal 10 branch uses standard updates without `upgrade-preflight`, retains
-Fastly configuration and does not create extra QA staff accounts. These are
-explicit settings rather than Unity-specific assumptions.
+This Drupal 11 branch provides `upgrade-preflight` and requires it before database
+updates. It uses standard updates, retains Fastly configuration and does not
+create extra QA staff accounts. Edge builds select Origins `dev-11.x`, matching
+the upstream Drupal 11 Edge configuration. Theme compilation remains disabled
+until its script and generated asset paths have been verified.
 
 To run without a scheduler, trigger a **new pipeline** on this application's
 `CORP-855` branch using `shared_ci_ref=CORP-855` and `ci_action=edge-finalise`.
@@ -62,3 +64,17 @@ publishes code, then after deployment `edge-finalise` replaces Edge data and
 finalises it. An `edge_publish=false` artifact build has not deployed new code.
 There is no automatic dependency or deployment-completion check between them.
 Only trigger refresh when replacing Edge's current databases/files is intended.
+
+## Local Composer recovery
+
+If Composer fails during bootstrap because its vendor autoloader references a
+missing file after package updates, use an independent Composer executable to
+regenerate the autoloader, for example:
+
+```bash
+/usr/local/bin/composer dump-autoload --no-plugins --no-scripts
+```
+
+Then install the existing lockfile using the project PHP 8.3 environment.
+Regenerating autoload files alone does not install missing packages or validate
+patches and scaffold output. Avoid a broad dependency update as a recovery step.
