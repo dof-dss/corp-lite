@@ -1,0 +1,29 @@
+uuid: 9ad602c9-1d05-4a03-99d4-0cfafe4a3f0a
+langcode: en
+status: true
+dependencies:
+  module:
+    - flag
+title: 'Default cron handler'
+id: flag_cron
+weight: 0
+module: flag
+callback: 'flag#cron'
+scheduler:
+  id: simple
+  configuration:
+    rules:
+      - '*/15+@ * * * *'
+launcher:
+  id: serial
+  configuration:
+    timeouts:
+      lock_timeout: 3600
+    launcher:
+      thread: 0
+logger:
+  id: database
+  configuration:
+    method: '3'
+    expire: 1209600
+    retain: 1000
