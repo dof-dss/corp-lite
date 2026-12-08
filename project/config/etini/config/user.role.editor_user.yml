@@ -156,6 +156,7 @@ permissions:
   - 'edit own remote_video media'
   - 'hide topic or feature on homepage'
   - 'manage qa accounts'
+  - 'reorder book pages'
   - 'reschedule scheduled transitions node application'
   - 'reschedule scheduled transitions node article'
   - 'reschedule scheduled transitions node contact'

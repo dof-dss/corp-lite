@@ -170,6 +170,7 @@ permissions:
   - 'edit terms in site_global_topics'
   - 'hide topic or feature on homepage'
   - 'manage qa accounts'
+  - 'reorder book pages'
   - 'reschedule scheduled transitions node application'
   - 'reschedule scheduled transitions node article'
   - 'reschedule scheduled transitions node contact'
