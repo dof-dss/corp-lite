@@ -13,6 +13,7 @@ module:
   block_content: 0
   block_visibility_groups: 0
   breakpoint: 0
+  cer: 0
   ckeditor5: 0
   ckeditor5_allowed_html: 0
   ckeditor5_premium_features: 0
@@ -81,6 +82,7 @@ module:
   layout_builder: 0
   layout_discovery: 0
   link: 0
+  link_field_autocomplete_filter: 0
   link_fix_absolute_urls: 0
   linkit: 0
   locale: 0
