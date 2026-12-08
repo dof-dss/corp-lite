@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   module:
+    - book
     - etini_district_inspectors
     - eu_cookie_compliance
     - media
@@ -15,6 +16,7 @@ label: 'anonymous user'
 weight: -10
 is_admin: false
 permissions:
+  - 'access book list'
   - 'access content'
   - 'display eu cookie compliance popup'
   - 'readonlymode access messages'
