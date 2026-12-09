@@ -4,14 +4,9 @@ verbose: true
 types:
   node:
     '*': '*'
-  taxonomy_term:
-    '*': '*'
 types_translation_lock: {  }
 form_op_lock:
   node:
     mode: 0
     values: {  }
-  taxonomy_term:
-    mode: 0
-    values: {  }
-timeout: null
+timeout: 1800

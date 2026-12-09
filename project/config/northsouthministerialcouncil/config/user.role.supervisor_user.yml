@@ -133,6 +133,7 @@ permissions:
   - 'edit own remote_video media'
   - 'edit terms in site_topics'
   - 'hide topic or feature on homepage'
+  - 'reorder book pages'
   - 'reorder terms in site_topics'
   - 'reschedule scheduled transitions node contact'
   - 'reschedule scheduled transitions node department_management'

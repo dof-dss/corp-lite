@@ -13,10 +13,10 @@ module:
   block_content: 0
   block_visibility_groups: 0
   breakpoint: 0
+  cer: 0
   ckeditor5: 0
   ckeditor5_allowed_html: 0
   ckeditor5_premium_features: 0
-  ckeditor5_premium_features_fullscreen: 0
   ckeditor5_premium_features_import_word: 0
   clientside_validation: 0
   clientside_validation_jquery: 0
@@ -25,7 +25,6 @@ module:
   config_ignore: 0
   config_split: 0
   content_lock: 0
-  content_lock_timeout: 0
   content_moderation: 0
   contextual: 0
   corplite_aliases: 0
@@ -71,7 +70,6 @@ module:
   google_tag: 0
   handy_cache_tags: 0
   help: 0
-  history: 0
   hseni_homepage: 0
   http_cache_control: 0
   image: 0
@@ -82,9 +80,9 @@ module:
   jquery_ui_menu: 0
   language: 0
   layout_builder: 0
-  layout_builder_expose_all_field_blocks: 0
   layout_discovery: 0
   link: 0
+  link_field_autocomplete_filter: 0
   link_fix_absolute_urls: 0
   linkit: 0
   locale: 0

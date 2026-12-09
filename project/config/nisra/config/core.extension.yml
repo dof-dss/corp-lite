@@ -15,13 +15,13 @@ module:
   block_field: 0
   block_visibility_groups: 0
   breakpoint: 0
+  cer: 0
   chosen: 0
   chosen_field: 0
   chosen_lib: 0
   ckeditor5: 0
   ckeditor5_allowed_html: 0
   ckeditor5_premium_features: 0
-  ckeditor5_premium_features_fullscreen: 0
   ckeditor5_premium_features_import_word: 0
   clientside_validation: 0
   clientside_validation_jquery: 0
@@ -76,7 +76,6 @@ module:
   google_tag: 0
   handy_cache_tags: 0
   help: 0
-  history: 0
   http_cache_control: 0
   image: 0
   inline_entity_form: 0
@@ -87,6 +86,7 @@ module:
   language: 0
   libraries: 0
   link: 0
+  link_field_autocomplete_filter: 0
   link_fix_absolute_urls: 0
   linkit: 0
   locale: 0
