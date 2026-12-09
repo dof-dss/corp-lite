@@ -138,6 +138,7 @@ permissions:
   - 'edit own remote_video media'
   - 'edit own researcher_profiles content'
   - 'hide topic or feature on homepage'
+  - 'reorder book pages'
   - 'reschedule scheduled transitions node article'
   - 'reschedule scheduled transitions node contact'
   - 'reschedule scheduled transitions node gallery'

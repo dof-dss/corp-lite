@@ -1,20 +1,19 @@
-uuid: 5bdeed27-8bc6-40bd-a0cd-d32629ce6a88
+uuid: 32d3b78b-4ca1-4087-8165-de9354708b15
 langcode: en
 status: true
 dependencies:
   module:
-    - content_lock_timeout
+    - flag
 title: 'Default cron handler'
-id: content_lock_timeout_cron
-weight: -9
-module: content_lock_timeout
-callback: content_lock_timeout_cron
+id: flag_cron
+weight: 0
+module: flag
+callback: 'flag#cron'
 scheduler:
-  id: crontab
+  id: simple
   configuration:
     rules:
-      - '58 * * * *'
-    catch_up: 0
+      - '*/15+@ * * * *'
 launcher:
   id: serial
   configuration:

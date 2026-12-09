@@ -114,6 +114,7 @@ permissions:
   - 'edit own publication content'
   - 'edit own remote_video media'
   - 'hide topic or feature on homepage'
+  - 'reorder book pages'
   - 'reschedule scheduled transitions node contact'
   - 'reschedule scheduled transitions node department_management'
   - 'reschedule scheduled transitions node featured_content_list'

@@ -33,9 +33,9 @@ settings:
       - redo
       - '|'
       - specialCharacters
-      - fullScreen
       - chart
       - node
+      - fullscreen
   plugins:
     ckeditor5_heading:
       enabled_headings:

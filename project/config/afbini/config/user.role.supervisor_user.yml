@@ -155,6 +155,7 @@ permissions:
   - 'edit terms in services'
   - 'edit terms in site_topics'
   - 'hide topic or feature on homepage'
+  - 'reorder book pages'
   - 'reorder terms in services'
   - 'reorder terms in site_topics'
   - 'reschedule scheduled transitions node article'

@@ -11,6 +11,7 @@ dependencies:
     - taxonomy.vocabulary.sectors
     - taxonomy.vocabulary.site_topics
   module:
+    - book
     - file
     - filter
     - media
@@ -26,6 +27,7 @@ label: 'authenticated user'
 weight: 1
 is_admin: false
 permissions:
+  - 'access book list'
   - 'access content'
   - 'access media overview'
   - 'delete own files'
