@@ -15,7 +15,7 @@ parameters:
     default: development
   shared_ci_ref:
     type: string
-    default: CORP-855
+    default: main
 orbs:
   continuation: circleci/continuation@0.4.0
   circleci-cli: circleci/circleci-cli@0.1.9
