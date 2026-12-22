@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f5bfae6178a8a17146226dae05231a4c",
+    "content-hash": "b53673585e884ca3ade3f94868887f01",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1476,16 +1476,16 @@
         },
         {
             "name": "dof-dss/nicsdru_origins_modules",
-            "version": "11.1.2",
+            "version": "11.x-dev",
             "source": {
                 "type": "git",
                 "url": "https://github.com/dof-dss/nicsdru_origins_modules.git",
-                "reference": "f8fbc4201e01eb997f9788100a4944356d5a05ee"
+                "reference": "5a8bf621ff06c831dde0532b70a2c6cf214d4fff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dof-dss/nicsdru_origins_modules/zipball/f8fbc4201e01eb997f9788100a4944356d5a05ee",
-                "reference": "f8fbc4201e01eb997f9788100a4944356d5a05ee",
+                "url": "https://api.github.com/repos/dof-dss/nicsdru_origins_modules/zipball/5a8bf621ff06c831dde0532b70a2c6cf214d4fff",
+                "reference": "5a8bf621ff06c831dde0532b70a2c6cf214d4fff",
                 "shasum": ""
             },
             "require": {
@@ -1504,9 +1504,9 @@
             "description": "Generic modules for DOF-DSS Drupal sites",
             "support": {
                 "issues": "https://github.com/dof-dss/nicsdru_origins_modules/issues",
-                "source": "https://github.com/dof-dss/nicsdru_origins_modules/tree/11.1.2"
+                "source": "https://github.com/dof-dss/nicsdru_origins_modules/tree/11.x"
             },
-            "time": "2026-11-19T16:06:28+00:00"
+            "time": "2026-12-08T20:43:07+00:00"
         },
         {
             "name": "drupal/a11y_form_helpers",
@@ -23281,6 +23281,7 @@
     "aliases": [],
     "minimum-stability": "dev",
     "stability-flags": {
+        "dof-dss/nicsdru_origins_modules": 20,
         "drupal/block_field": 5,
         "drupal/cer": 10,
         "drupal/ckeditor5_allowed_html": 20,
@@ -23301,5 +23302,5 @@
         "composer-runtime-api": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.6.0"
 }
